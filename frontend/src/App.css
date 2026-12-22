@@ -1,3 +1,25 @@
+.kite-corner-banner {
+  position: relative;
+  padding: 8px 16px 11px;
+  background: #1f2933;
+  color: #f5f7fa;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: center;
+  overflow-wrap: break-word;
+}
+
+.kite-corner-banner::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #e12d39, #f7c948, #3ebd93, #2186eb, #8662c7);
+}
+
 .shop {
   max-width: 960px;
   margin: 0 auto;

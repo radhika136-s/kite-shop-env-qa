@@ -11,6 +11,10 @@ function App() {
   const [thanked, setThanked] = useState(false);
 
   return (
+    <>
+    <div className="kite-corner-banner" data-testid="kite-corner-banner">
+      Kite Corner – handpicked kites for you
+    </div>
     <main className="shop">
       <h1 data-testid="heading">Kite Shop</h1>
       <div className="kites">
@@ -28,6 +32,7 @@ function App() {
         <p className="thanks" data-testid="thanks-message">Thanks! Your kite is on the way.</p>
       )}
     </main>
+    </>
   );
 }
 
