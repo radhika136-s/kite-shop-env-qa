@@ -1,34 +1,83 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+.shop {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 48px 24px;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #1f2933;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+.shop h1 {
+  font-size: 2.5rem;
+  margin: 0 0 32px;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
+.kites {
+  display: flex;
+  gap: 24px;
+}
+
+.kite-card {
+  flex: 1;
+  background: #fff;
+  border: 1px solid #e4e7eb;
+  border-top: 6px solid;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.kite-card h2 {
+  font-size: 1.25rem;
+  margin: 0 0 8px;
+}
+
+.price {
+  font-size: 1.125rem;
+  margin: 0 0 16px;
+}
+
+.kite-card button {
+  display: block;
+  padding: 10px 24px;
+  font-size: 1rem;
+  background: #1f2933;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.kite-card button:hover {
+  background: #3e4c59;
+}
+
+.accent-red { border-top-color: #e12d39; }
+.accent-blue { border-top-color: #2186eb; }
+.accent-rainbow {
+  border-top: 1px solid #e4e7eb;
+  padding-top: 29px;
+  position: relative;
+  overflow: hidden;
+}
+
+.accent-rainbow::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: linear-gradient(90deg, #e12d39, #f7c948, #3ebd93, #2186eb, #8662c7);
+}
+
+.thanks {
+  margin-top: 32px;
+  font-size: 1.125rem;
+  color: #0e7c5a;
+}
+
+@media (max-width: 640px) {
+  .kites {
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
-}
-
-.App-link {
-    color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+  }
 }
