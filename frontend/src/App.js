@@ -13,7 +13,7 @@ function App() {
   return (
     <>
     <div className="kite-corner-banner" data-testid="kite-corner-banner">
-      Kite Corner – handpicked kites for you
+      <span aria-hidden="true">🪁</span> Kite Corner – handpicked kites for you
     </div>
     <main className="shop">
       <h1 data-testid="heading">Kite Shop</h1>
